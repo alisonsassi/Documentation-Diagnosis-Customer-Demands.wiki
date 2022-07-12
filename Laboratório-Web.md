@@ -5,9 +5,6 @@
     Login: 4
     Senha provisoria:4
     Resetar a senha para provisória: delete from lab_login_web where ds_usuario_web ='4'
-
-    Teste@123
-
 **Login paciente**:
     Login: 1015760251
     Senha: M49G1I

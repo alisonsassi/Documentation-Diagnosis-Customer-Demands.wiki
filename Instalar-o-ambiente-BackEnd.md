@@ -6,3 +6,13 @@ Siga esse passo a passo:
 ![Clean e Build](https://user-images.githubusercontent.com/95632786/183429833-fc9e21eb-18d7-45c5-8731-6047f30a0e34.png)
 ![Debug](https://user-images.githubusercontent.com/95632786/183429835-94617a6b-a05e-490c-8f83-314063771526.png)
 
+
+Se ocorrer um erro:
+
+
+Rodar os comandos:
+setx _JAVA_OPTIONS -Djava.net.preferIPv4Stack=true
+setx JAVA_TOOL_OPTIONS -Djava.net.preferIPv4Stack=true
+setx JDK_JAVA_OPTIONS -Djava.net.preferIPv4Stack=true
+
+

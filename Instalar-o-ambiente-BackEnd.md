@@ -1,8 +1,8 @@
-Siga esse passo a passo:
+Existe um passo a passo já criado pela Philips:
 
 [https://github.com/philips-emr/tasy/wiki/Tasy-HTML5-Environment-for-Developers](https://github.com/philips-emr/tasy/wiki/Tasy-HTML5-Environment-for-Developers)
 
-
+Porém deixo o erro que pode ocorrer após a configuração.
 
 Se ocorrer um erro de internet, é um erro da Philips Global.
 
